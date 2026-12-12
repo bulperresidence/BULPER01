@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "BULPER 01",
+  "short_name": "BULPER 01",
+  "description": "Informasi dan iuran warga Bulu Permai Residence",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5FAF8",
+  "theme_color": "#0B6B4D",
+  "lang": "id",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
